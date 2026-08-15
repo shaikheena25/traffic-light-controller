@@ -1,0 +1,8 @@
+| Clock Cycle | Road A | Road B |
+| ----------- | ------ | ------ |
+| Reset       | Green  | Red    |
+| 1           | Yellow | Red    |
+| 2           | Red    | Green  |
+| 3           | Red    | Yellow |
+| 4           | Green  | Red    |
+| Repeat      | ...    | ...    |

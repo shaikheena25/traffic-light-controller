@@ -1,0 +1,19 @@
+
+
+## Description
+This project implements a simple Traffic Light Controller using a Finite State Machine (FSM).
+
+## Features
+- Road A Green → Yellow → Red
+- Road B Red → Green → Yellow
+- Automatic cyclic operation
+- Reset support
+
+## Tools
+- Xilinx Vivado / ISE
+- ModelSim
+
+## Files
+traffic_light_controller.v
+traffic_light_controller_tb.v
+README.md
